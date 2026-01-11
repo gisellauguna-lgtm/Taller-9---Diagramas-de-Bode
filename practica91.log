@@ -1,0 +1,15 @@
+LTspice 24.1.10 for Windows
+Circuit: C:\Users\HP\Documents\practica91.net
+Start Time: Sat Jan 10 12:54:52 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.412 seconds.
+
+Files loaded:
+C:\Users\HP\Documents\practica91.net
+C:\Users\HP\AppData\Local\LTspice\lib\sub\UniversalOpAmp1.lib
+
